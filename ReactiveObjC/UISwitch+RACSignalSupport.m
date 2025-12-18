@@ -6,8 +6,9 @@
 //  Copyright (c) 2013 GitHub, Inc. All rights reserved.
 //
 
+#if TARGET_OS_IOS || TARGET_OS_TV
 #import "UISwitch+RACSignalSupport.h"
-#import <ReactiveObjC/EXTKeyPathCoding.h>
+#import "EXTKeyPathCoding.h"
 #import "UIControl+RACSignalSupportPrivate.h"
 
 @implementation UISwitch (RACSignalSupport)
@@ -17,3 +18,4 @@
 }
 
 @end
+#endif

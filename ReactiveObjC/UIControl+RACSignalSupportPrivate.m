@@ -6,6 +6,7 @@
 //  Copyright (c) 2013 GitHub, Inc. All rights reserved.
 //
 
+#if TARGET_OS_IOS || TARGET_OS_TV
 #import "UIControl+RACSignalSupportPrivate.h"
 #import "NSObject+RACDeallocating.h"
 #import "NSObject+RACLifting.h"
@@ -46,3 +47,4 @@
 }
 
 @end
+#endif

@@ -6,8 +6,9 @@
 //  Copyright (c) 2012 GitHub, Inc. All rights reserved.
 //
 
+#if TARGET_OS_IOS || TARGET_OS_TV
 #import "UIControl+RACSignalSupport.h"
-#import <ReactiveObjC/EXTScope.h>
+#import "EXTScope.h"
 #import "RACCompoundDisposable.h"
 #import "RACDisposable.h"
 #import "RACSignal.h"
@@ -41,3 +42,4 @@
 }
 
 @end
+#endif

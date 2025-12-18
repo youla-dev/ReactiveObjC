@@ -6,8 +6,9 @@
 //  Copyright (c) 2013 GitHub. All rights reserved.
 //
 
+#if TARGET_OS_IOS || TARGET_OS_TV
 #import "UIGestureRecognizer+RACSignalSupport.h"
-#import <ReactiveObjC/EXTScope.h>
+#import "EXTScope.h"
 #import "NSObject+RACDeallocating.h"
 #import "NSObject+RACDescription.h"
 #import "RACCompoundDisposable.h"
@@ -38,3 +39,4 @@
 }
 
 @end
+#endif

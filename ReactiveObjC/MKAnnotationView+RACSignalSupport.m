@@ -6,6 +6,7 @@
 //  Copyright (c) 2015 GitHub. All rights reserved.
 //
 
+#if TARGET_OS_IOS
 #import "MKAnnotationView+RACSignalSupport.h"
 #import "NSObject+RACDescription.h"
 #import "NSObject+RACSelectorSignal.h"
@@ -29,3 +30,5 @@
 }
 
 @end
+
+#endif

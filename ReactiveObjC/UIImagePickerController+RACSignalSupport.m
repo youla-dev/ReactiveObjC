@@ -6,6 +6,7 @@
 //  Copyright (c) 2014 GitHub. All rights reserved.
 //
 
+#if TARGET_OS_IOS || TARGET_OS_TV
 #import "UIImagePickerController+RACSignalSupport.h"
 #import "RACDelegateProxy.h"
 #import "RACSignal+Operations.h"
@@ -51,3 +52,4 @@ static void RACUseDelegateProxy(UIImagePickerController *self) {
 }
 
 @end
+#endif

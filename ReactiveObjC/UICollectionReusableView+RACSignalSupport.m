@@ -6,6 +6,7 @@
 //  Copyright (c) 2013 GitHub, Inc. All rights reserved.
 //
 
+#if TARGET_OS_IOS || TARGET_OS_TV
 #import "UICollectionReusableView+RACSignalSupport.h"
 #import "NSObject+RACDescription.h"
 #import "NSObject+RACSelectorSignal.h"
@@ -29,3 +30,4 @@
 }
 
 @end
+#endif

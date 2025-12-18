@@ -6,6 +6,7 @@
 //  Copyright (c) 2013 GitHub, Inc. All rights reserved.
 //
 
+#if TARGET_OS_IOS || TARGET_OS_TV
 #import "UIActionSheet+RACSignalSupport.h"
 #import "RACDelegateProxy.h"
 #import "RACSignal+Operations.h"
@@ -47,3 +48,4 @@ static void RACUseDelegateProxy(UIActionSheet *self) {
 }
 
 @end
+#endif

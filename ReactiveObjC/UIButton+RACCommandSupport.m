@@ -6,8 +6,9 @@
 //  Copyright (c) 2013 GitHub, Inc. All rights reserved.
 //
 
+#if TARGET_OS_IOS || TARGET_OS_TV
 #import "UIButton+RACCommandSupport.h"
-#import <ReactiveObjC/EXTKeyPathCoding.h>
+#import "EXTKeyPathCoding.h"
 #import "RACCommand.h"
 #import "RACDisposable.h"
 #import "RACSignal+Operations.h"
@@ -54,3 +55,4 @@ static void *UIButtonEnabledDisposableKey = &UIButtonEnabledDisposableKey;
 }
 
 @end
+#endif
